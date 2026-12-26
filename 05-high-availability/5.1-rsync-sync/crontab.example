@@ -1,0 +1,1 @@
+* * * * * /home/labuser/bin/sync.sh >> /home/labuser/rsync.log 2>&1

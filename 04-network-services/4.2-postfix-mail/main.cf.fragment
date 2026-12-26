@@ -1,0 +1,14 @@
+myhostname = mail.os3.test
+mydomain = os3.test
+myorigin = $myhostname
+mydestination = $myhostname, localhost.$mydomain, localhost
+inet_interfaces = loopback-only
+inet_protocols = ipv4
+mynetworks = 127.0.0.0/8
+home_mailbox = Maildir/
+relayhost = [smtp.gmail.com]:587
+smtp_sasl_auth_enable = yes
+smtp_sasl_security_options = noanonymous
+smtp_tls_security_level = encrypt
+smtp_sasl_password_maps = lmdb:/etc/postfix/sasl_passwd
+smtp_tls_session_cache_database = lmdb:${data_directory}/smtp_scache
