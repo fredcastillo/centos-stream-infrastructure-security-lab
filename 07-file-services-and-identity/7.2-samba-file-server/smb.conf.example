@@ -1,0 +1,9 @@
+[compartido]
+    path = /srv/samba/compartido
+    browseable = yes
+    read only = no
+    guest ok = no
+    valid users = @sambalab
+    force group = sambalab
+    create mask = 0660
+    directory mask = 2770

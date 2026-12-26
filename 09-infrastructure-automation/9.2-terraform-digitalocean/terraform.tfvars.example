@@ -1,0 +1,7 @@
+droplet_name        = "os3vm"
+region              = "nyc1"
+size                = "s-1vcpu-1gb"
+image               = "ubuntu-22-04-x64"
+ssh_key_name        = "os3-terraform-key"
+ssh_public_key_path = "~/.ssh/os3_terraform.pub"
+admin_cidr          = "192.0.2.10/32"

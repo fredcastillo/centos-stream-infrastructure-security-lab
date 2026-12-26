@@ -1,0 +1,1 @@
+/srv/nfs/os3 192.168.56.11(rw,sync,root_squash,no_subtree_check)

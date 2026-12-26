@@ -1,0 +1,13 @@
+[Unit]
+Description=Samba Active Directory Domain Controller (lab)
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+ExecStart=/usr/local/samba/sbin/samba -i
+ExecReload=/bin/kill -HUP $MAINPID
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target

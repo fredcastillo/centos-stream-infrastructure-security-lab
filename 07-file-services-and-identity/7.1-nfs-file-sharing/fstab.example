@@ -1,0 +1,1 @@
+192.168.56.10:/srv/nfs/os3 /mnt/os3 nfs4 defaults,_netdev,nofail 0 0

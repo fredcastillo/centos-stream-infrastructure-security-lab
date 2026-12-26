@@ -1,0 +1,21 @@
+---
+- name: Configurar servidor web NGINX
+  hosts: linux
+  become: true
+  tasks:
+    - name: Actualizar caché APT cuando corresponde
+      ansible.builtin.apt:
+        update_cache: true
+        cache_valid_time: 3600
+      when: ansible_facts.os_family == 'Debian'
+
+    - name: Instalar NGINX
+      ansible.builtin.package:
+        name: nginx
+        state: present
+
+    - name: Iniciar y habilitar NGINX
+      ansible.builtin.service:
+        name: nginx
+        state: started
+        enabled: true
